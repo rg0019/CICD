@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-08T00:10:49 EDT" name="Suite" finished-at="2026-04-08T00:11:53 EDT" duration-ms="64648">
+    <groups>
+      <group name="Purchase">
+        <method signature="SubmitOrder.submitOrder(java.util.HashMap)[pri:0, instance:project.tests.SubmitOrder@4145bad8]" name="submitOrder" class="project.tests.SubmitOrder"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2026-04-08T00:10:49 EDT" name="Submit Order Test" finished-at="2026-04-08T00:11:53 EDT" duration-ms="64648">
+      <class name="project.tests.SubmitOrder">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:project.tests.SubmitOrder@4145bad8]" started-at="2026-04-08T00:10:49 EDT" name="launchApplication" finished-at="2026-04-08T00:10:54 EDT" duration-ms="5500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:project.tests.SubmitOrder@4145bad8]" started-at="2026-04-08T00:10:54 EDT" name="submitOrder" data-provider="getData" finished-at="2026-04-08T00:11:24 EDT" duration-ms="29839" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Abcde1234, product=ADIDAS ORIGINAL, email=rubalgpt@yahoo.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:project.tests.SubmitOrder@4145bad8]" started-at="2026-04-08T00:11:24 EDT" name="tearDown" finished-at="2026-04-08T00:11:25 EDT" duration-ms="563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:project.tests.SubmitOrder@4145bad8]" started-at="2026-04-08T00:11:25 EDT" name="launchApplication" finished-at="2026-04-08T00:11:30 EDT" duration-ms="5330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:project.tests.SubmitOrder@4145bad8]" started-at="2026-04-08T00:11:30 EDT" name="submitOrder" data-provider="getData" finished-at="2026-04-08T00:11:47 EDT" duration-ms="17101" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Abcde1234, product=IPHONE 13 PRO, email=rubalgpt@yahoo.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:project.tests.SubmitOrder@4145bad8]" started-at="2026-04-08T00:11:47 EDT" name="tearDown" finished-at="2026-04-08T00:11:47 EDT" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:project.tests.SubmitOrder@4145bad8]" started-at="2026-04-08T00:11:47 EDT" name="launchApplication" finished-at="2026-04-08T00:11:52 EDT" duration-ms="4778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderHistoryTest()[pri:0, instance:project.tests.SubmitOrder@4145bad8]" started-at="2026-04-08T00:11:52 EDT" name="OrderHistoryTest" finished-at="2026-04-08T00:11:53 EDT" depends-on-methods="project.tests.SubmitOrder.submitOrder" duration-ms="1187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:project.tests.SubmitOrder@4145bad8]" started-at="2026-04-08T00:11:53 EDT" name="tearDown" finished-at="2026-04-08T00:11:53 EDT" duration-ms="101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- project.tests.SubmitOrder -->
+    </test> <!-- Submit Order Test -->
+  </suite> <!-- Suite -->
+</testng-results>
